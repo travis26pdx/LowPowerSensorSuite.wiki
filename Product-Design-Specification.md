@@ -1,5 +1,6 @@
 # ECE 412 Product Design Specification
 Team 13 - Wei Yan, Eyal Eynis, Travis Johnson, Wenyu Bi
+
 Faculty Advisor: John M. Acken, Industry Sponsor: David Burnett
 
 ## Executive Summary / Concept of Operations
@@ -21,27 +22,43 @@ Another competitor is Davis Instruments’ EnviroMonitor system. Their systems a
 
 ## Requirements
 ### Must
-The microcontroller must be in a low power state when not in use.
-The entire system must consume less average power compared to last year’s system.
-The system must be converted into a PCB assembly.
-The system must include at least 4 field monitoring sensors.
-The system must be placed in an outdoor-fieldable enclosure.
+* The microcontroller must be in a low power state when not in use.
+
+* The entire system must consume less average power compared to last year’s system.
+
+* The system must be converted into a PCB assembly.
+
+* The system must include at least 4 field monitoring sensors.
+
+* The system must be placed in an outdoor-fieldable enclosure.
+
 ### Should
-The environmental sensor suite should use rechargeable batteries.
-The environmental sensor suite should have a greater lifetime than last year’s system.
+
+* The environmental sensor suite should use rechargeable batteries.
+
+* The environmental sensor suite should have a greater lifetime than last year’s system.
+
 ### May
-The environmental sensor suite may have forms of power scavenging such as solar power and/or wind power.
-The outdoor-fieldable enclosure for the system may be waterproof.
-Every sensor may have a programmable sampling rate by the user.
+
+* The environmental sensor suite may have forms of power scavenging such as solar power and/or wind power.
+
+* The outdoor-fieldable enclosure for the system may be waterproof.
+
+* Every sensor may have a programmable sampling rate by the user.
 
 ## System Architecture 
 
 
 ## Design Specification
-Sensor: Temperature, Humidity, Light intensity, Wind Speed, Carbon Dioxide, Oxygen and Water contact sensors
-Processor: TI CC3200
-Actuator: Data from all sensors sent back to the user via wireless.
-Power: Something below 12V, yet to be decided since we don’t have a sense of power consumption of the new microcontroller.
-Mechanical Design: Smallest form factor possible along with a strong and compact housing.
-Development Environment: Code Composer Studio 
+* Sensor: Temperature, Humidity, Light intensity, Wind Speed, Carbon Dioxide, Oxygen and Water contact sensors
+
+* Processor: TI CC3200
+
+* Actuator: Data from all sensors sent back to the user via wireless.
+
+* Power: Something below 12V, yet to be decided since we don’t have a sense of power consumption of the new microcontroller.
+
+* Mechanical Design: Smallest form factor possible along with a strong and compact housing.
+
+* Development Environment: Code Composer Studio 
 
